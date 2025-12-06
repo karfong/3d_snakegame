@@ -1,0 +1,20 @@
+.game-board-container {
+  width: 600px;
+  height: 600px;
+  background-color: #000;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  /* Fix for canvas not clipping to border-radius */
+  position: relative;
+  isolation: isolate;
+  transform: translateZ(0);
+}
+
+/* Ensure canvas takes full size */
+.game-board-container canvas {
+  width: 100% !important;
+  height: 100% !important;
+  outline: none;
+}
